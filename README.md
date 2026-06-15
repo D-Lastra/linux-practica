@@ -1,1 +1,1 @@
-# linux-practica
+mi primera practica de linux
